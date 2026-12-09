@@ -11,6 +11,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Kanishka257/Leetcode-Solutions/tree/master/0001-two-sum) |
+| [0242-valid-anagram](https://github.com/Kanishka257/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 ## Binary Search
 |  |
 | ------- |
@@ -42,6 +43,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Kanishka257/Leetcode-Solutions/tree/master/0014-longest-common-prefix) |
+| [0242-valid-anagram](https://github.com/Kanishka257/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Kanishka257/Leetcode-Solutions/tree/master/0344-reverse-string) |
 ## Trie
 |  |
@@ -51,4 +53,8 @@
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/Kanishka257/Leetcode-Solutions/tree/master/0344-reverse-string) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/Kanishka257/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
