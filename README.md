@@ -35,6 +35,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Kanishka257/Leetcode-Solutions/tree/master/0002-add-two-numbers) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Kanishka257/Leetcode-Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 ## Recursion
 |  |
 | ------- |
@@ -53,6 +54,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Kanishka257/Leetcode-Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0125-valid-palindrome](https://github.com/Kanishka257/Leetcode-Solutions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Kanishka257/Leetcode-Solutions/tree/master/0344-reverse-string) |
 ## Sorting
